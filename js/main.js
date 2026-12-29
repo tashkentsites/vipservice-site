@@ -67,14 +67,13 @@ function update() {
   const url = 'https://t.me/vipserviceuz?text=' + encodeURIComponent(message());
   $('bubble').textContent = message();
   $('tip').textContent = chosen ? chosen.tip : 'Откроется Telegram с этим текстом, останется нажать «Отправить».';
-  $('dockTg').href = url;
+  $('dockTg').href = $('send').href = url;
   tel.classList.toggle('pick', !!(chosen && chosen.part));
   tel.querySelectorAll('[data-k]').forEach(g => g.classList.toggle('sel', !!chosen && g.dataset.k === chosen.part));
-  return url;
 }
 $('opts').onchange = e => { chosen = PROBLEMS[e.target.value]; update(); };
 $('model').oninput = update;
-$('form').onsubmit = e => { e.preventDefault(); window.open(update(), '_blank', 'noopener'); };
+$('form').onsubmit = e => { e.preventDefault(); $('send').click(); };
 function pick(e) {
   const g = e.target.closest('.tag');
   if (!g) return;

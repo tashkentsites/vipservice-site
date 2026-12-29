@@ -61,6 +61,7 @@ h3{font-size:22px;line-height:1.25;letter-spacing:-.01em}
 .tag:focus{outline:none}.tag:focus-visible rect{stroke:#fff;stroke-width:5}
 
 .brands{position:relative;overflow:hidden;padding:26px 0 34px;-webkit-mask:linear-gradient(90deg,transparent,#000 18%,#000 82%,transparent);mask:linear-gradient(90deg,transparent,#000 18%,#000 82%,transparent)}
+.brands-t{text-align:center;color:var(--soft);font-size:16px;margin-bottom:14px}
 .track{display:flex;width:max-content;animation:run 45s linear infinite}
 .brands:hover .track{animation-play-state:paused}
 @keyframes run{to{transform:translateX(-50%)}}
